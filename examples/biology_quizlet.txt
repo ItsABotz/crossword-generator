@@ -1,0 +1,10 @@
+Mitochondria	Cell organelle where respiration happens
+Photosynthesis	Process plants use to convert light into energy
+Chloroplast	Organelle that contains chlorophyll
+Osmosis	Movement of water across a semipermeable membrane
+Diffusion	Movement from high concentration to low concentration
+Enzyme	Biological catalyst
+Membrane	Boundary layer around a cell
+Nucleus	Control center of the cell
+Vacuole	Storage compartment in plant cells
+Ribosome	Structure that builds proteins
